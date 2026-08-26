@@ -7,9 +7,12 @@ ESMBoost: a protein language model-informed framework for cell–cell communicat
 ## The LRI prediction workflow
 ![Alt](Figure2.png)
 ## Data
-In this work，lncRNADisease is data1 and MNDR is data2.
+1. Dataset 1-Dataset 4 are ligand-receptor interaction datasets
+2. scRNA-seq can obtain from [GEO datasets](https://www.ncbi.nlm.nih.gov/gds)
+3. ESM-2 model=“esm2 t33 650M UR50” ([ESM-2](https://huggingface.co/facebook/esm2_t33_650M_UR50D))
+
 ## Environment
-Install python3.7 for running this model. And these packages should be satisfied:
+Install python3.9 for running this model. And these packages should be satisfied:
 
  - tensorflow-gpu $\approx$ 2.6.0
  - numpy $\approx$ 1.19.5
