@@ -14,21 +14,22 @@ ESMBoost: a protein language model-informed framework for cell–cell communicat
 ## Environment
 Install python3.9 for running this model. And these packages should be satisfied:
 
- - tensorflow-gpu $\approx$ 2.6.0
+ - pytorch == 1.13.1
  - numpy $\approx$ 1.19.5
  - pandas $\approx$ 1.1.5
  - scikit-learn $\approx$ 0.24.2
- - pai4sk == 3.5.2
+ - py-boost == 0.5.2
+ - transformers == 4.38.1
 ## Usage
-Default is 5-fold cross validation from $CV_{l}$ to $CV_{ind}$ on lncRNADisease  and MNDR databases. To run this model：
+Default is 5-fold cross validation on Dataset 1-Dataset 4 . To run this model for LRI identification：
 ```
-python mian.py
+python LRI_classifiy.py
 ```
-Extracting linear features for diseases and lncRNAs by SVD, to run:
+Extracting features for ligand and receptor by ESM-2, to run:
 ```
-python svd_feature/matrix_svd.py
+python Feature_extract.py
 ```
-Extracting nonlinear features for diseases and lncRNAs by VGAE, to run:
+Extracting CCC scoring by a Gaussian mixture model, to run:
 ```
-python nonlinear_feature/VGAE.py
+python CCC_inference.py
 ```
