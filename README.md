@@ -1,7 +1,11 @@
 # Overview
 ESMBoost: a protein language model-informed framework for cell–cell communication inference and therapeutic target prioritization
 
+## The pipeline of ESMBoost
 ![Alt](Figure1.png)
+
+## The LRI prediction workflow
+![Alt](Figure2.png)
 ## Data
 In this work，lncRNADisease is data1 and MNDR is data2.
 ## Environment
